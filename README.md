@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 3.0.00** · Android 11 or newer · no root
+**Current release: 3.0.17** · Android 11 or newer · no root
 
 <br/>
 
@@ -28,27 +28,29 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 | App | What it is for | Latest APK |
 |---|---|---|
-| **Meridian Core** | One library and memory for the family, the Trust Ledger, the Caretaker, the Translator, and the ADB helper that changes system settings without root | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
+| **Meridian Core** | One library and memory for the family, the Trust Ledger, the Caretaker, the Translator, the Memory Governor, and the ADB helper that changes system settings without root | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
 | **Meridian Chat** | Models on the phone with llama.cpp, or your own provider key; job adapters, Me mode, Teacher mode, Model Lab and Storage | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
 | **Meridian Gaming** | Live clocks and hardware readings, Clock profiles, heat guard, and Smart gaming: the least power that still holds the game | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
-| **Meridian Parallel** | Termux console and files, Forge, programs written with their tests and proven in the Sandbox, Diagnose, Recipe Compiler and Repro Lab | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
+| **Meridian Parallel** | Termux console and files, the Fixer, Forge, programs written with their tests and proven in the Sandbox, the Recipe Compiler, and Labs: Repro Lab, the Android Engineering Engine, the Generator, your own material in a sandbox, and a Library of sources | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
 | **NullCloud** | Read links, PDFs and text; Studio learns topics, scrapes sites and writes from sources only | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
 
 **Install Core first** for the connected family. Each of the other four also works on its own; some features need Core, Termux, Termux:API, Wireless debugging pairing, device permissions or a configured model.
 
 ---
 
-## New in 3.0.00
+## New in 3.0.17
 
-- **Core is the family's mind.** One library and one memory in one database, ranked by what really worked on this phone; trust rises only with evidence and every change is on the Trust Ledger, a verifiable hash chain.
-- **Every app's verified work is shared.** Commands that ran, files that passed their check, fixes the Sandbox proved and programs whose tests passed are kept in Core, and every model gets the closest verified work as an example before it answers.
-- **Core opens the apps for their work.** Only Core runs all the time; work between apps goes through Core, which opens the app that gets it and closes it again afterwards.
-- **Any model can have a program built.** Parallel writes it with its tests, runs them in its Sandbox, repairs what fails and saves the working program in Termux.
-- **14 LoRA adapters made only for Qwen3.5-4B** (they load only with a Qwen3.5-4B model, any quant), **Teacher mode** (an online model's passing fix teaches the local one), **Me mode**, **tools for local models** measured as reliable, and **Model Lab**.
-- **Forge**, **Recipe Compiler**, **Repro Lab**, **NullCloud Studio**, **Smart gaming**, **Theme Studio** and **Looks and Effects**.
-- **The Caretaker, Constitution, Proof Engine and Survival Mode**, the **internet switch** with Hard offline, **Core · Translator** (Croatian and English on the phone), and updates for the whole family from any app's drawer.
+- **Motion On, smooth again.** The living background no longer freezes the screen every two seconds. It was reading the theme's colour every 2 s in a way that made the WebView work out the style of the whole page again; on a long page, like the Fixer's output, that took long enough to drop frames. The colour is now read only when the theme or the accent changes. All five apps.
+- **Aurora and the Deck in one drawer.** Both orbs live in a drawer on the right edge, always in the same place, on every page and in every app. Its tab opens and closes it; closed, the tab shows a dot while work runs or something waits. They no longer move with a scroll, a sheet or her card.
+- **A lighter Deck orb.** While work runs, a serpent of light chases its own tail along the orb's edge. The compositor turns it, so it stays smooth while the Fixer is busy.
+- **The Fixer has its own page.** Diagnose is now called the Fixer, and its page is the Fixer alone: the Generator and Forge moved to Labs.
+- **Labs.** A new entry in Parallel's bottom bar (Files moved into Tools): Reproduce (Repro Lab), Engineer (the Android Engineering Engine), Generate, Material and Library in one page. One target bar on every tab says what is tested: the phone, Android, kernel, chip, vendor build, Termux, the sandbox session and the component you chose.
+- **Your own material, in a sandbox.** Bring in kernel sources, vendor files, system images, repositories, configs and patches by their path. Labs checks the size, copies them into the session's sandbox with a SHA-256, and lets you inspect, replace or remove them; the originals are only read. Sliders set the sandbox size limit, the time per command and how much Inspect shows.
+- **A clearer Generator.** Choose what to generate (practice cases, a program you describe, code on request, your own code), pick a level (Easy, Normal, Hard, Expert: each says what it sets), and follow each case through four steps: write, fix, prove in the Sandbox, keep.
+- **A Library with provenance.** Official sources first, each with its maintainer, branch, license, how it fits this phone (the common kernel branch is matched to this phone's kernel), the day its license was looked at, and the exact commit once fetched into the sandbox. Sources licensed package by package or not at all are kept apart. Add your own.
+- **The right version number.** Chat, Gaming, Parallel and NullCloud told Core they were 2.5.0, a number written into the shared shell long ago; they now report the version Android has installed.
 
-The complete list is in the [3.0.00 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.00).
+The complete list is in the [3.0.17 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.17).
 
 ---
 
