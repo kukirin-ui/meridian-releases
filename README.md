@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 3.0.17** · Android 11 or newer · no root
+**Current release: 3.0.30** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,19 +38,17 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 3.0.17
+## New in 3.0.30
 
-- **Motion On, smooth again.** The living background no longer freezes the screen every two seconds. It was reading the theme's colour every 2 s in a way that made the WebView work out the style of the whole page again; on a long page, like the Fixer's output, that took long enough to drop frames. The colour is now read only when the theme or the accent changes. All five apps.
-- **Aurora and the Deck in one drawer.** Both orbs live in a drawer on the right edge, always in the same place, on every page and in every app. Its tab opens and closes it; closed, the tab shows a dot while work runs or something waits. They no longer move with a scroll, a sheet or her card.
-- **A lighter Deck orb.** While work runs, a serpent of light chases its own tail along the orb's edge. The compositor turns it, so it stays smooth while the Fixer is busy.
-- **The Fixer has its own page.** Diagnose is now called the Fixer, and its page is the Fixer alone: the Generator and Forge moved to Labs.
-- **Labs.** A new entry in Parallel's bottom bar (Files moved into Tools): Reproduce (Repro Lab), Engineer (the Android Engineering Engine), Generate, Material and Library in one page. One target bar on every tab says what is tested: the phone, Android, kernel, chip, vendor build, Termux, the sandbox session and the component you chose.
-- **Your own material, in a sandbox.** Bring in kernel sources, vendor files, system images, repositories, configs and patches by their path. Labs checks the size, copies them into the session's sandbox with a SHA-256, and lets you inspect, replace or remove them; the originals are only read. Sliders set the sandbox size limit, the time per command and how much Inspect shows.
-- **A clearer Generator.** Choose what to generate (practice cases, a program you describe, code on request, your own code), pick a level (Easy, Normal, Hard, Expert: each says what it sets), and follow each case through four steps: write, fix, prove in the Sandbox, keep.
-- **A Library with provenance.** Official sources first, each with its maintainer, branch, license, how it fits this phone (the common kernel branch is matched to this phone's kernel), the day its license was looked at, and the exact commit once fetched into the sandbox. Sources licensed package by package or not at all are kept apart. Add your own.
-- **The right version number.** Chat, Gaming, Parallel and NullCloud told Core they were 2.5.0, a number written into the shared shell long ago; they now report the version Android has installed.
+- **Core routes every model job.** One table says which model server does what: 8080 Chat's main model, 8081 helper, 8082 judge (any model size now, the 1.5B limit is gone), 8083 NullCloud's own. Apps ask Core for a job, never a port, and Core picks the server and records why.
+- **The Fixer keeps its models.** The Fixer's lines, the Forge and Recipes keep their own server as before. Reading, writing and Aurora's answers take the first free server in order 8080, 8081, 8082, 8083; a failed one is skipped for a minute, and with none left the work goes on without a model.
+- **NullCloud works without a model.** It reads a page without a model (the page's key sentences) and sends Core a card of 3 to 5 questions and answers with its source and how it was made. Core keeps a card only when every answer is in its source. Its own model server moved to 8083.
+- **NullCloud's Studio understands a sentence.** Type "learn about solar panels", "write a blog about Termux" or "scrape a link 2 levels deep" and tap Go: it picks the function by your words, no model needed, and says which part needs one.
+- **Online models are off for now.** Chat's online answers and teacher, and every other app's online requests, stop with one clear line. Your keys and provider settings are kept.
+- **No part of an app can be silently off.** The build stops when a script ships that nothing loads. Every page notes any script that did not start, and Core's app list shows that app with the part named.
+- **Fixes.** The Debugger no longer stops a new session when a killed one ends late. Aurora's card no longer covers the orb over the Command deck. The Command deck shows the morning brief fresh. The dock's tab is easier to touch. Chat no longer loads an image projector it never used. Gaming no longer asks for Termux's permission.
 
-The complete list is in the [3.0.17 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.17).
+The complete list is in the [3.0.30 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.30).
 
 ---
 
