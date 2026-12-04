@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 3.0.30** · Android 11 or newer · no root
+**Current release: 3.0.32** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,17 +38,53 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 3.0.30
+## New in 3.0.32
 
-- **Core routes every model job.** One table says which model server does what: 8080 Chat's main model, 8081 helper, 8082 judge (any model size now, the 1.5B limit is gone), 8083 NullCloud's own. Apps ask Core for a job, never a port, and Core picks the server and records why.
-- **The Fixer keeps its models.** The Fixer's lines, the Forge and Recipes keep their own server as before. Reading, writing and Aurora's answers take the first free server in order 8080, 8081, 8082, 8083; a failed one is skipped for a minute, and with none left the work goes on without a model.
-- **NullCloud works without a model.** It reads a page without a model (the page's key sentences) and sends Core a card of 3 to 5 questions and answers with its source and how it was made. Core keeps a card only when every answer is in its source. Its own model server moved to 8083.
-- **NullCloud's Studio understands a sentence.** Type "learn about solar panels", "write a blog about Termux" or "scrape a link 2 levels deep" and tap Go: it picks the function by your words, no model needed, and says which part needs one.
-- **Online models are off for now.** Chat's online answers and teacher, and every other app's online requests, stop with one clear line. Your keys and provider settings are kept.
-- **No part of an app can be silently off.** The build stops when a script ships that nothing loads. Every page notes any script that did not start, and Core's app list shows that app with the part named.
-- **Fixes.** The Debugger no longer stops a new session when a killed one ends late. Aurora's card no longer covers the orb over the Command deck. The Command deck shows the morning brief fresh. The dock's tab is easier to touch. Chat no longer loads an image projector it never used. Gaming no longer asks for Termux's permission.
+- CI: always run Search by meaning (searchup.sh) even if earlier lab steps fail
+- Chat: drawer groups touch-sized, no model names in a comment; brandtest waits for the intro instead of sleeping
+- Parallel: live code screen while the model writes (streamed), and projects of several programs: plan, confirm, write one by one, run together
+- Chat: no typeof guards for functions that are always there
+- Chat: llama.cpp settings in drawers, models as tiles with a full card on tap, drawer groups that fold with Models first
+- Chat: RADV for Xclipse as a Vulkan driver choice (matrix cores), built by a hand-started workflow from a pinned commit
+- Core: translator pack tries GitHub LFS, media.githubusercontent.com and a mirror, and says in words why a source failed
+- Chat: CPU+GPU uses the owner's layer count and says where layers run; GPU+CPU modes with feed-forward or attention on the CPU (-ot)
+- Chat: Meridian Index v1 (Math, more cases, cost per answer, leaderboard, Index vs size or speed, JSON/Markdown/picture export)
+- Chat: live benchmark window (clusters, GPU, heat, memory, each test as it finishes) for Auto-tweak, Speed test, Model Lab and the Index
+- Chat: per-model llama.cpp choice, Auto-tweak offers its setups to pick from, CPU/GPU label on models
+- Chat Model Lab: the Meridian Index: the same five code-checked tests alone and with Meridian (the tools that fit, a fix round, a JSON schema, the rule checked and named, search instead of the whole text), one score and a report to copy
+- Chat Tweaks › Build: keep the build only where it is faster (the owner's llama-max.sh): CPU and GPU bench against Termux's package, empty chat and 2K, the model's own cores and threads; a model start uses the build only where it won
+- Chat Auto-tweak measures every setup with an empty chat and with 2048 tokens in it, so flash attention that slows long chats on the S26 is not picked
+- Chat: the owner's measured S26 set: on Xclipse flash attention starts off and KV stays f16 (10x prompt reading at 4K), 'Alen S26 (measured)' preset with his armv8.6-a+fp16 Vulkan build; GPU layers, threads and cores stay his
+- docs/plans/living-meridian.md: status after Core's one page, the intro and Aurora's window
+- Code field reads the committed code (pins rule) and leaves family ids out; the old scene keeps no screen-sized buffers; tests: a tap beside Aurora's taller window, the teacher test's commands are reads (Me mode allowlist)
+- bustest: note every plan Parallel opens, so the check sees it even when the Doctor clears it between two looks (the CI flake)
+- Aurora's window in the owner's design: pearl glass, gold rim, lotus, her orb beside her words, icons on her three questions, minimize and taller; same behaviour
+- Core: the intro film in place of the logo reveal: fitted whole, music with a sound button, Skip once the page is ready (2 s at the least), every cold start
+- Core one page: the background is Meridian's own code, a district for each part between its card and the hole, lit when it beats
+- Core one page: two worlds and a fibre black hole (hub-hole.js); the stable map of the owner's sketch outside, learning and the Knowledge Tree inside, two fingers fly you in; horizon of light gaps; Aurora's face off the page
+- Core one page in depth: ray-traced black hole with Aurora inside, floating glass parts in rings, living threads whose sparks the hole eats; tests follow the one page
+- Core: one page, the living system graph (black hole with Aurora, breathing rim, every organism part with its pulse)
+- docs/plans/living-meridian.md: status, steps 1-2 green, step 3 started
+- Aurora answers about any part of Meridian from the organism and its pulse, and speaks in every app
+- Health: the Caretaker's repair has its text, so a late Caretaker gets its Repair button (BeatTest caught it in CI)
+- CI saves Actions minutes: a push touching only plans or handoffs builds nothing, and a newer push cancels the run before it
+- docs/plans/living-meridian.md: status after step 2
+- Health: the repairs' real score from the Trust Ledger, a later confirmation for UNRESOLVED, and the pulse in its state
+- Parallel's Fixer and mined templates beat (organism nodes parallel.fixer and parallel.mining)
+- The pulse: Core's parts beat, Health judges every node against its cadence
+- The organism: one table of every part of the family (docs/ports.json "organism"), checked against the code
+- docs/plans/living-meridian.md: step 2 design (organism table in docs/ports.json, completeness check, tlm.beat and its judge)
+- docs/plans/living-meridian.md: the owner's decisions for Core's one page (graph, three layers, Aurora's faces, tap check, intro video)
+- Core's Activity log shows the newest 100 entries, not 40 (the store keeps 500)
+- Core's page without WebGL2 or after a lost graphics context: a plain menu instead of a blank screen
+- Fortify3032Test: Health's per-error seen time, the Caretaker's REMOVED count, source hosts with spaces and bars
+- CoreLearnGate: read a source's host by hand, not with URI.create
+- Health: a repair marks only its own error as seen
+- Caretaker: jobs persisted and scheduled on boot and update; session clean-up verified by Termux's own count; Allow once no longer undoes Always allow
+- Chat Me mode: only commands that read run by themselves (allowlist), everything else waits for a tap
+- docs/plans/living-meridian.md: the audit of 3.0.31 and the plan agreed with the owner (pulse, Aurora's voice, dreaming; Fix and Risk, rules that die, the cold critical tier, the Detector's control measurements, the denominator)
 
-The complete list is in the [3.0.30 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.30).
+The complete list is in the [3.0.32 release notes](https://github.com/kukirin-ui/meridian-releases/releases/tag/v3.0.32).
 
 ---
 
