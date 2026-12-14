@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 3.0.39** · Android 11 or newer · no root
+**Current release: 4.0.0** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,16 +38,18 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 3.0.39
+## New in 4.0.0
 
-- **Tweaks, rebuilt around your models.** Every model gets its own window: its model, its state and its live log. Windows move, resize, shrink to a chip, and several stay open at once.
-- **Settings in five clear places.** Ports, llama.cpp, Auto-tweak, Pipeline and Guard, each on one screen, every option with one sentence.
-- **Each model runs its own build.** A model starts with the llama.cpp build and settings made for it, so changing one never touches another.
-- **Mixture-of-experts models.** Chat runs MoE models: it checks what fits in real RAM, and Auto-tweak places the experts.
-- **Search by meaning as one system,** with its own embedding and reranker models, its own settings and an On/Off switch.
-- **Smoothness in Core's Settings.** Measures the page for 20 seconds: frames, late frames, GPU and drawing size.
-- **The Knowledge tree inside Core,** with Core's learning systems shown live.
-- **A calmer Chat start:** a still background and shortcuts instead of the welcome screen.
+- **Share to Meridian from any app.** Share a link, a text, a photo or a file to Meridian Chat, or a question to Ask Aurora; nothing is sent until you tap Send.
+- **Every answer shows its speed,** and Chat tells you when it works without internet.
+- **Shortcuts, a tile and a widget.** Long-press an app's icon for its shortcuts, open Aurora from Quick Settings, and keep Ask Aurora, the phone's temperature and the model's state on your home screen.
+- **Termux in one tap.** Core downloads and installs Termux and Termux:API for you, checks each file, and says in plain words what every package is for.
+- **Follow long work from anywhere.** When you leave the app, the Coder, the Fixer, a Lab or Media keep showing their progress in a notification, with Stop.
+- **Share what you made.** Send a run's steps, a diagram, a chat as Markdown or a Meridian Index score card through Android's share sheet.
+- **Core checks everything at start.** It says what is missing, from Termux to a model file or notifications, and fixes it with one tap where it can.
+- **Aurora knows the whole system.** Ask her about any part and she explains it; Turbo gives her model every core, every GPU layer and the largest context that fits, up to 65,536.
+- **Android VM lab.** Parallel › Labs › Android VM checks whether your phone can run a virtual machine through Android's own Virtualization Framework, gets its two permissions through Core, downloads a small checked Linux and boots it with its console in the app. No root.
+- **The Fixer in three tabs.** Fix, Reproduce and Recipes on one page: keep a failure as a package that runs again, prove the fix, and turn what worked into a recipe that is safe to run again.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
