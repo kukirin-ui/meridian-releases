@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.1** · Android 11 or newer · no root
+**Current release: 4.0.2** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,13 +38,14 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.1
+## New in 4.0.2
 
-- **Core starts every time.** A lock taken in the wrong order could freeze Core while it started, and Android then closed it as not responding; it no longer can.
-- **Pairing works from the notification again.** Pair opens Wireless debugging; you type the six digits into Meridian Core's notification while Settings stays open.
-- **Full screen again.** The status and navigation bars hide in every app and come back for a moment with a swipe from the edge.
-- **Core's header fits a phone.** The name, the readings, the clock and the mode no longer draw over each other.
-- **One light, in step.** A single kind of light travels along the lines and round the boxes in all five apps, on one shared clock, and fades out fully before it starts again. The breathing edges, pulsing tiles, sweeps and drifting mist are gone; Theme Studio's Light is on or off.
+- **Knowledge opens again.** Core's database library needed Kotlin's small runtime, which was missing; the Knowledge page answered with an error.
+- **The whole screen.** With the bars hidden, the page reaches the top edge instead of stopping under the camera.
+- **Pages keep their place.** Core redraws a page every few seconds; it no longer jumps back to the top, so Boot and the others scroll.
+- **The light no longer blinks.** A redrawn box's light joins the others before it is shown.
+- **One menu in Core.** The bottom menu repeated the top tabs and is gone; Health's items lost their yellow edge; Setup's rows keep clear of their line.
+- **Pairing reports instead of closing.** A failure inside pairing is shown in the notification instead of ending Core.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
