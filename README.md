@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.0** · Android 11 or newer · no root
+**Current release: 4.0.1** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,18 +38,13 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.0
+## New in 4.0.1
 
-- **Share to Meridian from any app.** Share a link, a text, a photo or a file to Meridian Chat, or a question to Ask Aurora; nothing is sent until you tap Send.
-- **Every answer shows its speed,** and Chat tells you when it works without internet.
-- **Shortcuts, a tile and a widget.** Long-press an app's icon for its shortcuts, open Aurora from Quick Settings, and keep Ask Aurora, the phone's temperature and the model's state on your home screen.
-- **Termux in one tap.** Core downloads and installs Termux and Termux:API for you, checks each file, and says in plain words what every package is for.
-- **Follow long work from anywhere.** When you leave the app, the Coder, the Fixer, a Lab or Media keep showing their progress in a notification, with Stop.
-- **Share what you made.** Send a run's steps, a diagram, a chat as Markdown or a Meridian Index score card through Android's share sheet.
-- **Core checks everything at start.** It says what is missing, from Termux to a model file or notifications, and fixes it with one tap where it can.
-- **Aurora knows the whole system.** Ask her about any part and she explains it; Turbo gives her model every core, every GPU layer and the largest context that fits, up to 65,536.
-- **Android VM lab.** Parallel › Labs › Android VM checks whether your phone can run a virtual machine through Android's own Virtualization Framework, gets its two permissions through Core, downloads a small checked Linux and boots it with its console in the app. No root.
-- **The Fixer in three tabs.** Fix, Reproduce and Recipes on one page: keep a failure as a package that runs again, prove the fix, and turn what worked into a recipe that is safe to run again.
+- **Core starts every time.** A lock taken in the wrong order could freeze Core while it started, and Android then closed it as not responding; it no longer can.
+- **Pairing works from the notification again.** Pair opens Wireless debugging; you type the six digits into Meridian Core's notification while Settings stays open.
+- **Full screen again.** The status and navigation bars hide in every app and come back for a moment with a swipe from the edge.
+- **Core's header fits a phone.** The name, the readings, the clock and the mode no longer draw over each other.
+- **One light, in step.** A single kind of light travels along the lines and round the boxes in all five apps, on one shared clock, and fades out fully before it starts again. The breathing edges, pulsing tiles, sweeps and drifting mist are gone; Theme Studio's Light is on or off.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
