@@ -46,6 +46,10 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 - **The light no longer blinks.** A redrawn box's light joins the others before it is shown.
 - **One menu in Core.** The bottom menu repeated the top tabs and is gone; Health's items lost their yellow edge; Setup's rows keep clear of their line.
 - **Pairing reports instead of closing.** A failure inside pairing is shown in the notification instead of ending Core.
+- **Android NDK r31.** Native Android build environment upgraded to NDK 31.0.16996043.
+- **Rust 1.100.1.** Pinned Rust toolchain, Android targets and cargo-ndk integrated into the phone build environment.
+- **Native Translator.** Marian translation engine compiled as ARM64 libmeridian_lang.so and packaged in Core.
+- **Aurora downloads.** Live download progress, installation status, error reporting and retry support.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
