@@ -136,10 +136,11 @@ SHA-256 18:58:EA:52:80:F2:7D:41:68:1B:73:DC:32:D7:AF:CD:69:39:21:DE:E2:97:B8:A3:
 
 | Repository | Purpose |
 |---|---|
+| [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code) | The source of the five apps (GNU GPL v3) |
 | [meridian-releases](https://github.com/kukirin-ui/meridian-releases) | Signed APKs, checksums and release notes |
 | [meridian-showcase](https://github.com/kukirin-ui/meridian-showcase) | Product overview, architecture, feature catalog and benchmarks |
 | [meridian-site](https://kukirin-ui.github.io/meridian-site/) | The website |
 
 ---
 **Meridian Family © 2026 Alen Požun** · [X / @termuxSolutions](https://x.com/termuxSolutions) · [XDA](https://xdaforums.com/m/termuxsolutions.13482532/)
-Component licences and notices are in the apps.
+Free software under the GNU GPL v3 ([LICENSE](LICENSE)); the source is [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code). Component licences and notices are in the apps.
