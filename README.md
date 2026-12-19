@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.2** · Android 11 or newer · no root
+**Current release: 4.0.3** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,18 +38,14 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.2
+## New in 4.0.3
 
-- **Knowledge opens again.** Core's database library needed Kotlin's small runtime, which was missing; the Knowledge page answered with an error.
-- **The whole screen.** With the bars hidden, the page reaches the top edge instead of stopping under the camera.
-- **Pages keep their place.** Core redraws a page every few seconds; it no longer jumps back to the top, so Boot and the others scroll.
-- **The light no longer blinks.** A redrawn box's light joins the others before it is shown.
-- **One menu in Core.** The bottom menu repeated the top tabs and is gone; Health's items lost their yellow edge; Setup's rows keep clear of their line.
-- **Pairing reports instead of closing.** A failure inside pairing is shown in the notification instead of ending Core.
-- **Android NDK r31.** Native Android build environment upgraded to NDK 31.0.16996043.
-- **Rust 1.100.1.** Pinned Rust toolchain, Android targets and cargo-ndk integrated into the phone build environment.
-- **Native Translator.** Marian translation engine compiled as ARM64 libmeridian_lang.so and packaged in Core.
-- **Aurora downloads.** Live download progress, installation status, error reporting and retry support.
+- **Fixes learned from fixes.** When two fixes that worked have the same shape, Core learns the rule behind them and tries it first on the next failure of that kind; every try is still checked by running it.
+- **One memory of the models.** How each model did on fixes is kept once, in Core, so every app asks the right model first.
+- **Health knows more.** The model servers, Survival Mode, Core's own start, the elevated shell and the translator's language pack now report their state, and each problem is said once.
+- **The Flight recorder remembers.** Every app's Flight recorder shows what changed on the phone, how many times and when it last happened.
+- **Best settings on this phone.** Model Lab shows the three fastest settings measured on your phone for each model server.
+- **Aurora says how things are now.** Asked about any part of Meridian, she also says how it is doing at this moment.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
