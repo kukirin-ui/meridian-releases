@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.4** · Android 11 or newer · no root
+**Current release: 4.0.5** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,12 +38,9 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.4
+## New in 4.0.5
 
-- **A coding agent that proves its work.** Before it changes anything, Parallel's Coder writes a small program that shows the problem and must fail; the change is done only when that program and the project's own check pass.
-- **Fixes without asking a model.** Fixes learned from earlier proven fixes are tried first, each checked and put back unless it works; then the model writes three fixes at once and the checks pick the one that holds.
-- **It reads code like an engineer.** The project map puts the most used files first, files open at the most suspect line, and tests and the files that check the work are never weakened to make a run pass.
-- **See the work happen.** Every engine's work is drawn live as a molecule: each stage a ball, what it holds around it, green for what passed and red for what failed.
+- **Meridian tests itself.** Core's Self-Test opens Chat and Parallel, taps and types like a person, asks a question, diagnoses a fixed error, and writes a report with PASS, FAIL or BLOCKED for every step, with the screen and the log of anything that failed, to Download/Meridian.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
