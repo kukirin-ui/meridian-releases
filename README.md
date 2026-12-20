@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.3** · Android 11 or newer · no root
+**Current release: 4.0.4** · Android 11 or newer · no root
 
 <br/>
 
@@ -38,14 +38,12 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.3
+## New in 4.0.4
 
-- **Fixes learned from fixes.** When two fixes that worked have the same shape, Core learns the rule behind them and tries it first on the next failure of that kind; every try is still checked by running it.
-- **One memory of the models.** How each model did on fixes is kept once, in Core, so every app asks the right model first.
-- **Health knows more.** The model servers, Survival Mode, Core's own start, the elevated shell and the translator's language pack now report their state, and each problem is said once.
-- **The Flight recorder remembers.** Every app's Flight recorder shows what changed on the phone, how many times and when it last happened.
-- **Best settings on this phone.** Model Lab shows the three fastest settings measured on your phone for each model server.
-- **Aurora says how things are now.** Asked about any part of Meridian, she also says how it is doing at this moment.
+- **A coding agent that proves its work.** Before it changes anything, Parallel's Coder writes a small program that shows the problem and must fail; the change is done only when that program and the project's own check pass.
+- **Fixes without asking a model.** Fixes learned from earlier proven fixes are tried first, each checked and put back unless it works; then the model writes three fixes at once and the checks pick the one that holds.
+- **It reads code like an engineer.** The project map puts the most used files first, files open at the most suspect line, and tests and the files that check the work are never weakened to make a run pass.
+- **See the work happen.** Every engine's work is drawn live as a molecule: each stage a ball, what it holds around it, green for what passed and red for what failed.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
