@@ -1,12 +1,12 @@
 <div align="center">
 
-# MERIDIAN FAMILY
+# MERIDIAN FAMILY 4.0.6
 
-### Five Android apps. One mind. Built and run on a phone.
+### On-Device Android Lab, Sandbox-Verified Fixer, Deterministic Media Engine & Rootless Engineering Workbench
 
-**Local AI · Termux engineering · device intelligence · shared knowledge that learns from its own work**
+**Five modular Android apps. One on-device engineering core. Built and tested on a phone in Termux. No root. No PC. GPL-3.0-or-later.**
 
-Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
+Every week, another local LLM chat wrapper appears. That is not what Meridian is. Meridian turns an Android 11+ phone into an engineering workbench: boot an Alpine Linux VM via AVF, compile APKs and verify 16 KB `.so` alignment in Termux without Debian or the NDK, diagnose and repair code inside a real Termux sandbox, and render deterministic 2D/3D/SVG/WAV assets and source-driven diagrams.
 
 **Current release: 4.0.6** · Android 11 or newer · no root
 
@@ -14,134 +14,98 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 <br/>
 
-[**⬇ DOWNLOAD ALL FIVE APPS**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
-[Website](https://kukirin-ui.github.io/meridian-site/) · [Feature showcase](https://github.com/kukirin-ui/meridian-showcase) · [Architecture](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/ARCHITECTURE.md) · [Report an issue](https://github.com/kukirin-ui/meridian-releases/issues)
+[**Download All Five Apps**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release (v4.0.6)](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
+[Website](https://kukirin-ui.github.io/meridian-site/) · [Source code](https://github.com/kukirin-ui/Meridian-Code) · [XDA Thread](https://xdaforums.com/t/app-11-gplv3-meridian-family-4-0-5-on-device-android-lab-avf-vm-on-phone-builds-sandbox-fixer-media-engine-rootless-workbench.4813857/) · [Report an issue](https://github.com/kukirin-ui/meridian-releases/issues)
 
 </div>
 
+![Meridian Fixer and Coder](https://raw.githubusercontent.com/kukirin-ui/Meridian-Code/integration-audited/docs/media/01-fixer-and-coder.jpg)
+
 ---
 
-## The suite
+## Download the Five APKs (v4.0.6)
 
-| **CORE** | **CHAT** | **GAMING** | **PARALLEL** | **NULLCLOUD** |
-|:---:|:---:|:---:|:---:|:---:|
-| The family's mind | Local AI | Device performance | Termux workstation | Research & reading |
-| Memory, trust, upkeep | 14 job adapters | Smart gaming | Programs, written and tested | Studio |
+| App | Role | Size | Direct APK |
+|---|---|---:|---|
+| **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 60.77 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
+| **Meridian Parallel** | Android Lab (AVF Alpine Linux VM, on-phone APK builds, HAL/SELinux/kernel testing, GitHub KVM runner), 12-language sandbox Fixer, fails-first Coder, Forge, deterministic Media Engine | 57.05 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
+| **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 54.89 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
+| **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 53.83 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
+| **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 53.37 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
 
-| App | What it is for | Latest APK |
-|---|---|---|
-| **Meridian Core** | One library and memory for the family, the Trust Ledger, the Caretaker, the Translator, the Memory Governor, and the ADB helper that changes system settings without root | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
-| **Meridian Chat** | Models on the phone with llama.cpp, or your own provider key; job adapters, Me mode, Teacher mode, Model Lab and Storage | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
-| **Meridian Gaming** | Live clocks and hardware readings, Clock profiles, heat guard, and Smart gaming: the least power that still holds the game | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
-| **Meridian Parallel** | Termux console and files, the Fixer, Forge, programs written with their tests and proven in the Sandbox, the Recipe Compiler, and Labs: Repro Lab, the Android Engineering Engine, the Generator, your own material in a sandbox, and a Library of sources | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
-| **NullCloud** | Read links, PDFs and text; Studio learns topics, scrapes sites and writes from sources only | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
-
-**Install Core first** for the connected family. Each of the other four also works on its own; some features need Core, Termux, Termux:API, Wireless debugging pairing, device permissions or a configured model.
+**Install Meridian Core first** to bind all five apps through one governor, trust ledger, and persistent Termux job runner. Each app also works standalone.
 
 ---
 
 ## New in 4.0.6
 
-- **Connect Termux in one tap.** In Core, Connect Termux copies one line and opens Termux: tap, Paste, Enter, and Termux brings you back to Core, which checks the link and goes on with Setup by itself. With Core on the phone the other apps leave this to Core.
-- **Set up Termux cannot hang.** Android's install screen opens again when you come back to Core, Open Android's installer brings it back by hand, and an add-on from another source that blocks the install is named, with a button to remove it.
-- **One sheet for what is happening.** The edge tab opens the work steps with the family's log below them; finished runs can be removed, a failed setup is written to the log, and the tab is grey when idle, blue while work runs, amber or red on a warning or error.
-- **A calmer work light.** The pill no longer blinks: a thin light runs from its middle out to both ends, and a download says how much of how much has come.
-- **Theme Studio stays where you scroll.** Scrolling up no longer throws you back to the bottom.
+- **Connect Termux in one tap.** In Core, Connect Termux copies one line and opens Termux: tap, Paste, Enter, and Termux brings you back to Core, which checks the link and continues Setup automatically.
+- **Set up Termux cannot hang.** Android's install screen reopens when returning to Core, Open Android's installer brings it back manually, and conflicting add-ons from other sources are named with a removal button.
+- **One sheet for what is happening.** The edge tab opens live work steps with the family log below them; finished runs can be cleared, failed setup steps are logged, and the tab reflects idle, running, warning, or error state.
+- **Calmer work indicator.** Smooth centered progress light with byte-level download progress.
+- **Theme Studio scroll stability.** Scrolling up keeps your position cleanly.
 
-Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
-
----
-
-## Quick install
-
-1. Open the [latest release](https://github.com/kukirin-ui/meridian-releases/releases/latest) or the [all-apps download page](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html).
-2. Install **Meridian Core** first, then Chat, Gaming, Parallel and NullCloud as you need them.
-3. In Core, follow the Wireless debugging pairing guide for system-level features.
-4. In Parallel, connect Termux for the console, files, packages and builds.
-5. Check each APK against the release's `SHA256SUMS.txt`.
-
-Later updates: any Meridian app's drawer shows what is missing or behind and updates it in one tap.
+Full changelog: [GitHub Releases](https://github.com/kukirin-ui/meridian-releases/releases) and [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
 ---
 
-## What is inside
+## Requirements & One-Tap Termux Setup
 
-### Core · the family's mind
-- One library for the family: documents, recipe cards, proven fixes, lessons, learned cards and the shared record of verified work, searched and ranked by evidence.
-- Learning Kernel: results from every app teach which answers, fixes and models work on this phone.
-- Trust Ledger: every change of trust in a verifiable hash chain; trust remembers the phone and Android version it was earned on.
-- A read-only shared view of Core's knowledge for every app, checked before it is trusted.
-- Opens the app a piece of work belongs to and closes it again, so only Core and the app on screen use memory.
-- Caretaker: upkeep while charging and idle; file clean-up always asked first.
-- Constitution, Proof Engine (a proof before consequential actions, verified after) and Survival Mode.
-- Core · Translator: Croatian and English on the phone, on Mozilla's engine.
-- A helper that changes system settings without root, through Wireless debugging.
-- The family's internet master switch, Theme Studio, the Reasoner, and settings shared by all five apps.
+1. **Android 11 or newer** (no root required).
+2. Download and install **`meridian-core.apk`** first from the [latest release](https://github.com/kukirin-ui/meridian-releases/releases/latest) or the [all-apps download page](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html), then install any of the other four apps you need.
+3. Open Core's **Setup**: it installs Termux and Termux:API verified against upstream SHA-256 release checksums and connects Termux in one tap.
+4. Enable **Wireless Debugging** once during initial pairing if you want rootless shell helper features (Game profiles, AVF permission grants, dumpsys, task controls). Debugging ports close once the local helper is running.
+5. Verify each downloaded APK against `SHA256SUMS.txt` below.
 
-### Chat · models on the phone
-- Local GGUF models through llama.cpp in Termux; CPU, Vulkan GPU or split; every llama-server option, llama.cpp built from source, Vulkan drivers and presets.
-- 14 LoRA adapters, trained exclusively on Qwen3.5-4B and loaded only with it (any quant; Q4_K_M recommended): Python, C/C++, shell, web, JVM, Rust/Go, a Termux fixer and worker, a judge, recipe cards, Android, local models, networking and conversation.
-- Me mode: commands run at once, files are checked in a sandbox and backed up first, destructive actions wait for a tap.
-- Teacher mode: an online model fixes what a local model could not, and the fix trains the local adapter.
-- Tools for local models that the Model Lab measured as reliable with tools.
-- Model Lab: live speed test and tests checked by code; the Store for GGUF models with this phone's measurements.
-- Optional online providers with your own keys; Chat holds the keys for the whole family.
-- Projects, memory, instructions, prompts, attachments, Storage, web search with citations, and training data exported per adapter.
-
-### Gaming · device performance
-- Live clocks for every CPU cluster and the GPU, battery, memory and hardware views, shareable reports.
-- Clock profiles, heat guard, Release RAM and task isolation, every value read back.
-- Smart gaming: per-game posture, the Sweet Spot Finder, the chip's efficiency fingerprint, a throttle forecast, a frame-time recorder and an exact restore.
-
-### Parallel · the Termux workstation
-- Console with sessions, files, plans and build recipes for Python, Node, Rust, Go, C/C++, Java, Ruby, PHP, Lua and shell.
-- Forge: from an idea to a proven product, with an architecture review, a security review of every line, README, FORGE.json and checksums.
-- Programs on request from any app and any model: written with their tests, proven in the Sandbox, repaired, saved in Termux.
-- Doctor, Diagnose (the cause by method, one verified fix at a time), the Debugger, the Recipe Compiler and the Repro Lab.
-- Debian and Ubuntu through proot-distro, SSH and local llama-server tooling.
-
-### NullCloud · research and reading
-- Links, PDFs and pasted text: summaries, steps, facts, claim checks, translation and follow-up questions; no size caps.
-- Studio: learn a topic from ranked sources into Core's library, scrape a page or a site with robots.txt respected, and write from sources only.
-- Reads only the public web, checked on every redirect.
+Later updates: any Meridian app's drawer flags missing or outdated family apps and updates them in one tap.
 
 ---
 
-## Privacy, signing and integrity
+## What Is Inside
 
-- Models run on the phone by default. Online providers are optional, use your own key and are switched on by you.
-- The internet switch: one per app and a master switch in Core; Hard offline drops all internet traffic of the Meridian apps and Termux.
-- Each app's page runs only its own scripts; Core's own screen cannot be opened by other apps.
-- All five APKs in a release are signed with the same certificate, verified against the pinned fingerprint before publication, and every release includes `SHA256SUMS.txt`.
-- The private signing key and its password stay with me and are never uploaded.
-- Public issues are visible to everyone: never include passwords, API keys, tokens or private logs.
+- **Android Lab (Inside Parallel)**: Probes AVF capabilities, downloads a SHA-256-pinned Alpine Linux 3.25.0 aarch64 virt kernel + initramfs, and boots a non-protected Linux guest VM on-device with a 4,000-line background console. Includes an on-phone Android build kit (Termux packages + `android.jar`, no Debian, no NDK, 16 KB `.so` alignment checks), HAL/driver/kernel/SELinux/init testing sessions, Android parts generator & fault drills, and an on-demand GitHub Actions KVM runner for virtual Android device tests and GKI kernel builds.
+- **Fixer (Evidence-First Debugging)**: 12-language error parsing, SBFL fault localization, model-free diagnosis first (MBD, hitting sets, Kepner-Tregoe IS / IS NOT), Zeller's `ddmin` delta debugging, read-only Termux analyzers (including ESLint 8 and 9), and real Termux sandbox verification with automatic rollback for unproven patches.
+- **Media Engine (Deterministic Outputs)**: Renders exact PNGs, frame sequences, lit 3D solids (`box3d` and meshes), script-free SVGs, and synthesized WAV audio (up to 4 tracks at 22,050 Hz). Inspects local OBJ/WAV/PNG/JPEG/MP4 assets, generates 10 layouts of fact-only technical diagrams from real source code, and exports verified score cards.
+- **Coder, Forge & Reverse Engineering**: Fails-first coding agent with explicit approval and full undo, binary and APK/JAR/DEX reverse engineering, staged Forge builds with per-stage evidence, and a live step graph shared across all five apps.
+- **Core, Gaming, NullCloud, Chat & Aurora**: Shared resource governor and sealed Trust Ledger (`UNVERIFIED` through `VERIFIED`), SPAKE2-paired rootless Wireless Debugging helper (`com.meridian.permission.ELEVATION`), live hardware telemetry and per-game profiles, master-switch-gated public web/PDF research studio, and optional local GGUF / LiteRT-LM / API AI with Aurora voice routing (prepares requests without auto-executing).
 
-### Family certificate fingerprint
+![Five Apps One Core](https://raw.githubusercontent.com/kukirin-ui/Meridian-Code/integration-audited/docs/media/02-five-apps-one-core.jpg)
+
+![Local Models No Cloud](https://raw.githubusercontent.com/kukirin-ui/Meridian-Code/integration-audited/docs/media/03-local-models-no-cloud.jpg)
+
+---
+
+## Signing Certificate & SHA-256 Checksums (v4.0.6)
+
+All five APKs are signed with the same release certificate so they update cleanly and only bind to each other. The private signing key never leaves the maintainer's device.
+
+```text
+Certificate SHA-256:
+18:58:EA:52:80:F2:7D:41:68:1B:73:DC:32:D7:AF:CD:69:39:21:DE:E2:97:B8:A3:8B:23:98:89:10:95:FA:B7
 ```
-SHA-256 18:58:EA:52:80:F2:7D:41:68:1B:73:DC:32:D7:AF:CD:69:39:21:DE:E2:97:B8:A3:8B:23:98:89:10:95:FA:B7
+
+### v4.0.6 APK SHA-256 Checksums (`SHA256SUMS.txt`)
+
+```text
+29b17719fc1297a66397327af921e913d766dbcf5527fcd5113d48323a40dcd3  meridian-core.apk
+78954d1a7796b36b71b3412476e0bbbbbba5ab4b3e8367f6dd44afc93302fb50  meridian-parallel.apk
+495ab6b19c87947d4200bf55282434d30e976794e95fc94a445b653936d0038e  meridian-chat.apk
+f1af714996ff505b47c8952e869723da32ddc05b2fd6c866ad644549fd1a8e29  meridian-gaming.apk
+4b8da82282349f81704f570452326fc80f71a89907aa70218266a756d6c3bbb3  meridian-nullcloud.apk
 ```
 
 ---
 
-## Documentation and support
-
-- [Feature catalog](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/FEATURE-CATALOG.md)
-- [Architecture](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/ARCHITECTURE.md)
-- [Benchmarks and device measurements](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/BENCHMARKS.md)
-- [Install and update](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/INSTALL-AND-RELEASE.md)
-- [Validation and boundaries](https://github.com/kukirin-ui/meridian-showcase/blob/main/docs/VALIDATION-AND-BOUNDARIES.md)
-- [Website](https://kukirin-ui.github.io/meridian-site/) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
-- [Report a problem](https://github.com/kukirin-ui/meridian-releases/issues), or use **Report a problem** in any app's Settings to prepare a report you review before sending.
-
-## Repositories
+## Repositories & Support
 
 | Repository | Purpose |
 |---|---|
-| [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code) | The source of the five apps (GNU GPL v3) |
-| [meridian-releases](https://github.com/kukirin-ui/meridian-releases) | Signed APKs, checksums and release notes |
-| [meridian-showcase](https://github.com/kukirin-ui/meridian-showcase) | Product overview, architecture, feature catalog and benchmarks |
-| [meridian-site](https://kukirin-ui.github.io/meridian-site/) | The website |
+| [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code) | Full source code of the five apps (GNU GPL-3.0-or-later) |
+| [meridian-releases](https://github.com/kukirin-ui/meridian-releases) | Signed APKs, `SHA256SUMS.txt`, and release notes |
+| [meridian-site](https://kukirin-ui.github.io/meridian-site/) | Project website, documentation, and interactive showcase |
+
+- **Bug reports**: Use **Report a problem** inside any app's Settings, open an issue in the [Issue Tracker](https://github.com/kukirin-ui/meridian-releases/issues), or post in the [XDA Thread](https://xdaforums.com/t/app-11-gplv3-meridian-family-4-0-5-on-device-android-lab-avf-vm-on-phone-builds-sandbox-fixer-media-engine-rootless-workbench.4813857/). Never post private tokens, API keys, or passwords in public issues.
 
 ---
 **Meridian Family © 2026 Alen Požun** · [X / @termuxSolutions](https://x.com/termuxSolutions) · [XDA](https://xdaforums.com/m/termuxsolutions.13482532/)
-Free software under the GNU GPL v3 ([LICENSE](LICENSE)); the source is [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code). Component licences and notices are in the apps.
+Free software under the GNU GPL-3.0-or-later ([LICENSE](LICENSE)); full source in [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code).
