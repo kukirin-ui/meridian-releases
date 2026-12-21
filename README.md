@@ -8,7 +8,7 @@
 
 Meridian turns an Android phone into an AI workstation. Core is the family's mind: one memory for all five apps, trust that only evidence raises, and the one app that always runs, opening each of the others when there is work for it. Every verified result is shared, and every model, local or online, learns from it.
 
-**Current release: 4.0.5** · Android 11 or newer · no root
+**Current release: 4.0.6** · Android 11 or newer · no root
 
 <a href="https://www.producthunt.com/posts/meridian-family?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-meridian-family" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1373199&theme=dark" alt="Meridian Family on Product Hunt" width="250" height="54" /></a>
 
@@ -40,9 +40,13 @@ Meridian turns an Android phone into an AI workstation. Core is the family's min
 
 ---
 
-## New in 4.0.5
+## New in 4.0.6
 
-- **Meridian tests itself.** Core's Self-Test opens Chat and Parallel, taps and types like a person, asks a question, diagnoses a fixed error, and writes a report with PASS, FAIL or BLOCKED for every step, with the screen and the log of anything that failed, to Download/Meridian.
+- **Connect Termux in one tap.** In Core, Connect Termux copies one line and opens Termux: tap, Paste, Enter, and Termux brings you back to Core, which checks the link and goes on with Setup by itself. With Core on the phone the other apps leave this to Core.
+- **Set up Termux cannot hang.** Android's install screen opens again when you come back to Core, Open Android's installer brings it back by hand, and an add-on from another source that blocks the install is named, with a button to remove it.
+- **One sheet for what is happening.** The edge tab opens the work steps with the family's log below them; finished runs can be removed, a failed setup is written to the log, and the tab is grey when idle, blue while work runs, amber or red on a warning or error.
+- **A calmer work light.** The pill no longer blinks: a thin light runs from its middle out to both ends, and a download says how much of how much has come.
+- **Theme Studio stays where you scroll.** Scrolling up no longer throws you back to the bottom.
 
 Everything new in each release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
