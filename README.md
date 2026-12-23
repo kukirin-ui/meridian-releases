@@ -1,6 +1,6 @@
 <div align="center">
 
-# MERIDIAN FAMILY 4.0.8
+# MERIDIAN FAMILY 4.0.9
 
 ### On-Device Android Lab, Sandbox-Verified Fixer, Deterministic Media Engine & Rootless Engineering Workbench
 
@@ -8,13 +8,13 @@
 
 Every week, another local LLM chat wrapper appears. That is not what Meridian is. Meridian turns an Android 11+ phone into an engineering workbench: boot an Alpine Linux VM via AVF, compile APKs and verify 16 KB `.so` alignment in Termux without Debian or the NDK, diagnose and repair code inside a real Termux sandbox, and render deterministic 2D/3D/SVG/WAV assets and source-driven diagrams.
 
-**Current release: 4.0.8** · Android 11 or newer · no root
+**Current release: 4.0.9** · Android 11 or newer · no root
 
 <a href="https://www.producthunt.com/posts/meridian-family?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-meridian-family" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1373199&theme=dark" alt="Meridian Family on Product Hunt" width="250" height="54" /></a>
 
 <br/>
 
-[**Download All Five Apps**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release (v4.0.8)](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
+[**Download All Five Apps**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release (v4.0.9)](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
 [Website](https://kukirin-ui.github.io/meridian-site/) · [Source code](https://github.com/kukirin-ui/Meridian-Code) · [XDA Thread](https://xdaforums.com/t/app-11-gplv3-meridian-family-4-0-5-on-device-android-lab-avf-vm-on-phone-builds-sandbox-fixer-media-engine-rootless-workbench.4813857/) · [Report an issue](https://github.com/kukirin-ui/meridian-releases/issues)
 
 </div>
@@ -23,40 +23,34 @@ Every week, another local LLM chat wrapper appears. That is not what Meridian is
 
 ---
 
-## Download the Five APKs (v4.0.8)
+## Download the Five APKs (v4.0.9)
 
 | App | Role | Size | Direct APK |
 |---|---|---:|---|
-| **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 61.77 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
-| **Meridian Parallel** | Android Lab (AVF Alpine Linux VM, on-phone APK builds, HAL/SELinux/kernel testing, GitHub KVM runner), 12-language sandbox Fixer, fails-first Coder, Forge, deterministic Media Engine | 57.66 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
-| **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 55.39 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
-| **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 54.31 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
-| **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 53.87 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
+| **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 64.16 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
+| **Meridian Parallel** | Android Lab (AVF Alpine Linux VM, on-phone APK builds, HAL/SELinux/kernel testing, GitHub KVM runner), 12-language sandbox Fixer, fails-first Coder, Forge, deterministic Media Engine | 58.07 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
+| **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 55.75 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
+| **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 54.64 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
+| **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 54.21 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
 
 **Install Meridian Core first** to bind all five apps through one governor, trust ledger, and persistent Termux job runner. Each app also works standalone.
 
 ---
 
-## New in 4.0.8
+## New in 4.0.9
 
 <!-- new -->
-- **One search for the whole family.** Chat, Aurora, the Coder, Media and NullCloud now ask the same library the same way, in English or Croatian; the Coder, Media and Aurora in Parallel and Core search by meaning too.
-- **The search tunes itself.** While the phone charges and rests, Core asks its own search 174 known questions and sets how strict it is for the models you use. Self-Test shows the result.
-- **The Fixer and the Coder learn your models.** They learn from what passed in the Sandbox how each model should be asked: how daring, and with the failed tries shown or from a clean start.
-- **A faster search by meaning.** Cards are compared in two passes, and the reranker reads only as many as fit the time an answer has.
-- **One theme everywhere.** A theme chosen in Core now changes the background, the windows and the text of all five apps; before, many looks left the old picture behind them.
-- **Aurora leads the work.** Ask for several things at once, typed or spoken: she plans the steps across Meridian's engines, asks before anything that changes the phone, and says what was checked and what was not.
-- **See the work as a diagram, in every app.** Every run is drawn live: what was tried, what was put back, what the Sandbox said and which patch won. The System map shows all eleven engines and what runs now.
-- **The better proven model gets the job.** Among the models that are running, Core gives a job to the one whose results were better on this phone.
-- **Loading another model really loads it.** A port that already answered used to keep its old model.
-- **The glass is back.** One missing bracket had switched off most of the design since 4.0.6: menus were see-through and words lay on words. Menus, sheets and cards have their ground again in all five apps.
-- **Self-Test taps everything.** Full now taps every button, box and list of the five apps once, in a practice mode where nothing is real, and names each one that does nothing, breaks or is covered. It also asks 16 of the engines' 22 functions something real.
-- **Back closes what is open.** The phone's Back now works in Core too, and closes Aurora, Licenses, the Recipe library and every other window before it leaves a page.
-- **Models make room politely.** When a model needs memory, Core stops others one at a time and only as many as needed, never one that is answering. Why a model did not start is remembered, also after a restart.
-- **Buttons that did nothing work again.** Connect Termux, Start, Stop and Build index of the search, Fetch into the sandbox in Labs, and Live log.
-- **A light look you can read.** Light and System no longer mix dark plates with dark text, in any app.
-- **Text from outside gives no orders.** After a web page, a file or a picture came into a chat, a command the model writes waits for your tap, also in Me mode.
-- **Long texts do not stop the page.** A long pasted log no longer freezes Aurora, and a reply full of blank lines no longer freezes Chat.
+- **A local model that uses tools.** A model on your phone can now search your library, run a small program, work out exact sums, read the phone's state, repair code, read a project, draw a picture or a diagram, and go on with what it learned. The phone is asked first; the web only when the library has nothing, and only when you switched it on.
+- **See every step while it works.** Each tool shows live under the answer, marked phone or web. One tap opens the diagram of the whole turn.
+- **A Coder that asks for help.** While it works on a project it can look something up, try a small program outside your project, and get the Fixer's diagnosis when a check fails. It tells you why it wants to run a command, and after it read a web page its commands wait for you.
+- **The Coder and the Fixer know your whole project.** One fast reader finds where a name is defined, who uses it and what a change can break, also in large projects.
+- **Edits that find their place.** A change goes in even when the model did not copy the old lines exactly, and only what it changes is written.
+- **Hard questions go to a stronger model.** Each message is weighed first. An easy one gets the small quick model, a hard one the bigger one, and an empty answer goes on to the next.
+- **One AutoTune.** Every place that looks for faster settings now asks the same engine. It measures, repeats the winner, and keeps a setting only when it is really faster.
+- **Pause means pause.** When the phone gets too hot or low on battery, long work stops where it is and goes on from there later.
+- **Repair and Build work with Parallel closed.** Another app can ask for them, and you still allow each change in a notification.
+- **Aurora's models look after themselves.** Core downloads and checks what she needs.
+- **Exact sums at any length.** Long numbers are right to the last digit.
 <!-- /new -->
 
 Full changelog: [GitHub Releases](https://github.com/kukirin-ui/meridian-releases/releases) and [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
@@ -89,7 +83,7 @@ Later updates: any Meridian app's drawer flags missing or outdated family apps a
 
 ---
 
-## Signing Certificate & SHA-256 Checksums (v4.0.8)
+## Signing Certificate & SHA-256 Checksums (v4.0.9)
 
 All five APKs are signed with the same release certificate so they update cleanly and only bind to each other. The private signing key never leaves the maintainer's device.
 
@@ -98,15 +92,15 @@ Certificate SHA-256:
 18:58:EA:52:80:F2:7D:41:68:1B:73:DC:32:D7:AF:CD:69:39:21:DE:E2:97:B8:A3:8B:23:98:89:10:95:FA:B7
 ```
 
-### v4.0.8 APK SHA-256 Checksums (`SHA256SUMS.txt`)
+### v4.0.9 APK SHA-256 Checksums (`SHA256SUMS.txt`)
 
 <!-- sums -->
 ```text
-90a71800dbbc8ef5c5a25a4681dc6eb285c6c3b29cb7c587a53947a8e1dfe38a  meridian-core.apk
-3b4decba888962259987cec5cd56fe53ee031f170e1fbf08605c5dad8de0c285  meridian-parallel.apk
-0164a2f57c178b0dde0de2bb1b79691b362b6c06b028bbb345fd33f7ca29caba  meridian-chat.apk
-f62d9acfca3e2a373f381dc0618dc872d5ded451b2752d09bf1f68ef1c73ccbb  meridian-gaming.apk
-3da951fbcdccd4990599d350874a041b8ed0a27c5a99f0cc482f49d45258c9c9  meridian-nullcloud.apk
+8a769ecc7a8f0135ea4b50972d6abd6a99183662c621aadba18f58fa9449bfa9  meridian-core.apk
+a1c0054a680d33953b93d12eab025062e378dcf5bd43a4e1fea6f60965098da8  meridian-parallel.apk
+b93418f1ca6becb3e176d3f08928530cd1066c255eb382e84295951e79d8e865  meridian-chat.apk
+187ac10b7903825b62df1cee5f1b0a610169d7f2a3dc2ef98ffbd4c2b1f5436f  meridian-gaming.apk
+28264ac58e845f06f80774bd2e8e54ac5057c5b3c16f570ea2bf60087570168f  meridian-nullcloud.apk
 ```
 <!-- /sums -->
 
