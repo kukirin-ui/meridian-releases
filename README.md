@@ -27,9 +27,9 @@ Every week, another local LLM chat wrapper appears. That is not what Meridian is
 
 | App | Role | Size | Direct APK |
 |---|---|---:|---|
-| **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 64.84 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
+| **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 64.85 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
 | **Meridian Parallel** | Android Lab (AVF Alpine Linux VM, on-phone APK builds, HAL/SELinux/kernel testing, GitHub KVM runner), 12-language sandbox Fixer, fails-first Coder, Forge, deterministic Media Engine | 57.52 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
-| **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 56.22 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
+| **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 56.23 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
 | **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 53.89 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
 | **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 53.67 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
 
@@ -91,11 +91,11 @@ Certificate SHA-256:
 
 <!-- sums -->
 ```text
-ef1420410fa789c48a3e43cf6a8217e77199724c44fcdcce06f4b95c998018ec  meridian-core.apk
-b014925db97310e51524102ab0292956d977279696647c49a9f8f0d6bb512d3d  meridian-parallel.apk
-12c36acaab70c6c67dd9d68bf274e085c8bcdfbead6ab49c600a092cad7d577d  meridian-chat.apk
-0c8e5f70ff5d1d05c6a7926aa8e5cc8d02c3ac241d1b4354a7c090ca8d8dc982  meridian-gaming.apk
-19bc348bbc914983bf8d59fa119d5bac2fa1d518dac0b848a4a8166acdf9d190  meridian-nullcloud.apk
+cff2fb5ef4f43c70c669a273a2213061ed7b9b56a03f806c5f24e9d60e8343d4  meridian-core.apk
+734a42192e80f77dc024834748509483adff8af45f05301c93a4a4258d0adf2f  meridian-parallel.apk
+fa17825c1ece29e9a846d70af9ef550e85de3c4eeae1e64feb4a380ef95909ea  meridian-chat.apk
+d19ec8a103851cba83aa33998b4f3be8db6e78b6de060d3ba3417d6aed0a8885  meridian-gaming.apk
+58bcb7ab24312135996cbbb65a87a346565aa655679b4f3e0e8fed519e736570  meridian-nullcloud.apk
 ```
 <!-- /sums -->
 
