@@ -1,6 +1,6 @@
 <div align="center">
 
-# MERIDIAN FAMILY 4.1.6
+# MERIDIAN FAMILY 4.1.7
 
 ### On-Device Android Lab, Sandbox-Verified Fixer, Deterministic Media Engine & Rootless Engineering Workbench
 
@@ -8,13 +8,13 @@
 
 Every week, another local LLM chat wrapper appears. That is not what Meridian is. Meridian turns an Android 11+ phone into an engineering workbench: boot an Alpine Linux VM via AVF, compile APKs and verify 16 KB `.so` alignment in Termux without Debian or the NDK, diagnose and repair code inside a real Termux sandbox, and render deterministic 2D/3D/SVG/WAV assets and source-driven diagrams.
 
-**Current release: 4.1.6** · Android 11 or newer · no root
+**Current release: 4.1.7** · Android 11 or newer · no root
 
 <a href="https://www.producthunt.com/posts/meridian-family?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-meridian-family" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1373199&theme=dark" alt="Meridian Family on Product Hunt" width="250" height="54" /></a>
 
 <br/>
 
-[**Download All Five Apps**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release (v4.1.6)](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
+[**Download All Five Apps**](https://github.com/kukirin-ui/meridian-releases/blob/main/download-all.html) · [Latest release (v4.1.7)](https://github.com/kukirin-ui/meridian-releases/releases/latest) · [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html)
 [Website](https://kukirin-ui.github.io/meridian-site/) · [Source code](https://github.com/kukirin-ui/Meridian-Code) · [XDA Thread](https://xdaforums.com/t/app-11-gplv3-meridian-family-4-0-5-on-device-android-lab-avf-vm-on-phone-builds-sandbox-fixer-media-engine-rootless-workbench.4813857/) · [Report an issue](https://github.com/kukirin-ui/meridian-releases/issues)
 
 </div>
@@ -23,27 +23,26 @@ Every week, another local LLM chat wrapper appears. That is not what Meridian is
 
 ---
 
-## Download the Five APKs (v4.1.6)
+## Download the Five APKs (v4.1.7)
 
 | App | Role | Size | Direct APK |
 |---|---|---:|---|
 | **Meridian Core** | Shared resource governor, sealed Trust Ledger, protected rootless Wireless Debugging helper, persistent Termux job runner, Self-Test | 64.89 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-core.apk) |
 | **Meridian Parallel** | Android Lab (AVF Alpine Linux VM, on-phone APK builds, HAL/SELinux/kernel testing, GitHub KVM runner), 12-language sandbox Fixer, fails-first Coder, Forge, deterministic Media Engine | 57.54 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-parallel.apk) |
 | **Meridian Chat** | Optional local GGUF models (`llama.cpp`), LiteRT-LM (NPU/GPU/CPU), user-supplied online API keys, 14 Qwen3.5-4B LoRA adapters, Model Lab, Aurora voice router | 56.24 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-chat.apk) |
-| **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 53.90 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
-| **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 53.68 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
+| **Meridian Gaming** | Live CPU cluster/GPU/battery/thermal telemetry via Core, thermal-cutoff benchmarks, Game Bubble FPS overlay, per-game profiles, safe task killer | 53.91 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-gaming.apk) |
+| **Meridian NullCloud** | Local-first Research Studio: public HTTPS and PDF fetching gated by master internet switch, native PDF extraction, Morning Radar, two-source verified knowledge cards | 53.69 MB | [Download](https://github.com/kukirin-ui/meridian-releases/releases/latest/download/meridian-nullcloud.apk) |
 
 **Install Meridian Core first** to bind all five apps through one governor, trust ledger, and persistent Termux job runner. Each app also works standalone.
 
 ---
 
-## New in 4.1.6
+## New in 4.1.7
 
 <!-- new -->
-- **An online agent can use the phone, with your Allow.** Over Online access, Claude or another agent can now see Meridian's screens, tap, type, film them, read their logs and time how fast they open. One Allow lasts an hour and covers only Meridian's five apps.
-- **What matters still asks every time.** Installing, removing, commands, links and switches each ask with everything the agent sent. Banks, passwords, messages, mail and Android's settings are never touched.
-- **Only your finger says yes.** Meridian's own questions ignore a tap that a program made, so no agent can allow something for itself.
-- **It works while Parallel does not.** The phone's tools are Core's own, so an agent can look into an app that stands still, run Self-Test, and test and build Meridian's source.
+- **The models have their engines.** Setup downloads llama.cpp ready-built for the CPU and for the GPU, checks each file and installs it for six ports. Until now the files were never published, and Setup said "done" without them. A release now stops when one is missing.
+- **Core's readings of the phone reach every app again.** Its own rule refused each one since 13 December, so memory, heat and battery stayed empty. Small jobs also no longer wait for memory that Android has free.
+- **Calmer apps.** NullCloud no longer reads your clipboard when it opens, Aurora asks for your name once, and when you write to her only her window moves above the keyboard. Termux shows the same state in every app.
 <!-- /new -->
 
 Full changelog: [GitHub Releases](https://github.com/kukirin-ui/meridian-releases/releases) and [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
@@ -76,7 +75,7 @@ Later updates: any Meridian app's drawer flags missing or outdated family apps a
 
 ---
 
-## Signing Certificate & SHA-256 Checksums (v4.1.6)
+## Signing Certificate & SHA-256 Checksums (v4.1.7)
 
 All five APKs are signed with the same release certificate so they update cleanly and only bind to each other. The private signing key never leaves the maintainer's device.
 
@@ -85,15 +84,15 @@ Certificate SHA-256:
 18:58:EA:52:80:F2:7D:41:68:1B:73:DC:32:D7:AF:CD:69:39:21:DE:E2:97:B8:A3:8B:23:98:89:10:95:FA:B7
 ```
 
-### v4.1.6 APK SHA-256 Checksums (`SHA256SUMS.txt`)
+### v4.1.7 APK SHA-256 Checksums (`SHA256SUMS.txt`)
 
 <!-- sums -->
 ```text
-3ad294d3f24ed2922594845d3c2c3242751ad759592888074ed4337e100d1977  meridian-core.apk
-a1518995b131795c51d525b6de2a48dde00d7907cacedc49609078b249f4ba6f  meridian-parallel.apk
-ee4f3e8c99d3d62342e9a23d243237d6b86bb055d661d0172cf1645f7b927476  meridian-chat.apk
-e308d8f1dea5ddcd8fa74f68a831d392582ed3711b603acb394ffdf89c9140d2  meridian-gaming.apk
-f903f1e70c316449c0bf663554bc7731f3134c76d538e9d075e2b5ca212636de  meridian-nullcloud.apk
+4722f98da00cc5e3440457312058c196cb1660436ad04ca432b75813da353872  meridian-core.apk
+f3b6554dd5961b2f56c0f89f3603b3a475f04649be53c7bd3cb9fe09ffe7128c  meridian-parallel.apk
+cdb1047aa12ca10129e05ea2bbd5614939b818bc1ee3f31627f0f473d3f99a67  meridian-chat.apk
+7faa39747e9c15cf4591f564665aa19f43d2d9045cb2c9032498b208c43bad15  meridian-gaming.apk
+09f9f4b066e29a34d908704708de3b56839686902ba595d2ccc30d3f9daf1eac  meridian-nullcloud.apk
 ```
 <!-- /sums -->
 
